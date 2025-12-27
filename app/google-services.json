@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1080780550256",
+    "project_id": "volunteerhub-590c3",
+    "storage_bucket": "volunteerhub-590c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080780550256:android:2065040afdade02f5644b5",
+        "android_client_info": {
+          "package_name": "com.example.volunteerhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080780550256-qrmpefrh56d3ab8b62rdlctepld4kerk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.volunteerhub",
+            "certificate_hash": "aa6c2f9b9b335ecf27ba2917d07f03149bcb8d3b"
+          }
+        },
+        {
+          "client_id": "1080780550256-01341c5k16g58hglso7b92i8jk1tksf5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt6s9rCxhxhYRNI2U_RKjGXH3MmffpDNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080780550256-01341c5k16g58hglso7b92i8jk1tksf5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

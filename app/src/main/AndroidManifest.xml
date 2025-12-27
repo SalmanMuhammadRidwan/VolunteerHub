@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VolunteerHub"
+        android:enableOnBackInvokedCallback="true">
+
+        <!-- AUTH (ENTRY POINT) -->
+        <activity
+            android:name=".auth.AuthActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- VOLUNTEER -->
+        <activity
+            android:name=".ui.volunteer.VolunteerDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.volunteer.VolunteerEventListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.volunteer.JoinedEventActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.volunteer.EventDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.volunteer.VolunteerProfileActivity"
+            android:exported="false" />
+
+        <!-- ORGANIZATION -->
+        <activity
+            android:name=".ui.organization.OrgDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.organization.EventListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.organization.AddEventActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.organization.EditEventActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.organization.EventParticipantsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.organization.OrgProfileActivity"
+            android:exported="false" />
+
+        <!-- OPTIONAL / REMOVE IF UNUSED -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            tools:ignore="UnusedAttribute" />
+
+    </application>
+
+</manifest>
